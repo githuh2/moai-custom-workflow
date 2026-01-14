@@ -1,0 +1,21 @@
+# SPEC Workflow Custom Settings
+# This file is NOT overwritten during MoAI-ADK updates
+# Project-specific SPEC workflow configuration
+
+spec_workflow:
+  # Archive settings for completed SPECs
+  archive:
+    enabled: true                      # Enable archive feature
+    path: .moai/specs/archive          # Archive destination path
+    ask_on_complete: true              # Ask user before archiving
+    auto_move: false                   # Auto-move without asking (overrides ask_on_complete)
+
+  # SPEC status tracking
+  status:
+    track_completion: true             # Track SPEC completion status
+    require_all_tests_pass: true       # Require all tests pass before marking complete
+
+  # Lifecycle management
+  lifecycle:
+    default_level: spec-anchored       # Default lifecycle level (spec-first, spec-anchored, spec-as-source)
+    preserve_history: true             # Keep status history in SPEC metadata

@@ -1,0 +1,12 @@
+{
+  "name": "moai-custom-workflow",
+  "description": "Custom SPEC workflow settings with archive support for MoAI-ADK projects",
+  "version": "1.0.0",
+  "author": {
+    "name": "IPMS Team"
+  },
+  "homepage": "https://github.com/githuh2/moai-custom-workflow",
+  "repository": "https://github.com/githuh2/moai-custom-workflow.git",
+  "license": "MIT",
+  "keywords": ["moai-adk", "spec", "archive", "workflow", "custom-settings"]
+}
